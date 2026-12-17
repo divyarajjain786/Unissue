@@ -143,5 +143,5 @@ Run the evaluator:
 python evaluate.py
 
 ## Credits
-
+Built by Divya Raj Jain
 Built for the BharatGen Embeddathon using the BharatGen `param2-embedding` API.
